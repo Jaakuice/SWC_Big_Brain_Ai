@@ -153,7 +153,7 @@ Categories of RNS types with date patterns and examples to aid in selection.
 
 ## File Count and Coverage
 
-**Total Files:** 184 PDFs
+**Total Files:** 185 PDFs
 **Date Range:** Apr 2025 - Nov 2026
 **Coverage:** Comprehensive regulatory record of all material company events
 
