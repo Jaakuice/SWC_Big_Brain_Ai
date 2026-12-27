@@ -112,7 +112,7 @@ Contains historical media coverage and appearances related to SWC.
 
 ---
 
-### **`/RNS/`** (197 files)
+### **`/RNS/`** (200 files)
 - **Type:** Text documents
 - **Content:** Regulatory News Service (RNS) announcements - official company filings and disclosures required by UK stock exchange regulations
 - **Date Range:** Apr 2025 - Dec 2026
@@ -239,14 +239,14 @@ Contains structured social media data extracted from X.com (Twitter) accounts re
 | knowledge | 10 | MD, CSV |
 | Legacy media/News articles | 12 | TXT |
 | Legacy media/Tv appearances | 1 | TXT |
-| RNS | 197 | TXT |
+| RNS | 200 | TXT |
 | Smarter Web | 37 | TXT |
 | Tennyson | 20 | PDF |
 | Tweets/asjwebley | 25 | JSON, MD |
 | Tweets/Croesus_BTC | 19 | JSON, MD |
 | Tweets/smarterwebuk | 18 | JSON, MD |
 | Youtube | 182 | TXT |
-| **TOTAL** | **~542 files** | |
+| **TOTAL** | **~545 files** | |
 
 ---
 
